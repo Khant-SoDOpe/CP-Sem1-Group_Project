@@ -12,3 +12,4 @@
 /Users/khant/MFU Classes/1st Year/1st Sem/1501116 Computer Programming/Group Project/Number_Guessing_Game/obj/Debug/net9.0/Number_Guessing_Game.pdb
 /Users/khant/MFU Classes/1st Year/1st Sem/1501116 Computer Programming/Group Project/Number_Guessing_Game/obj/Debug/net9.0/Number_Guessing_Game.genruntimeconfig.cache
 /Users/khant/MFU Classes/1st Year/1st Sem/1501116 Computer Programming/Group Project/Number_Guessing_Game/obj/Debug/net9.0/ref/Number_Guessing_Game.dll
+/Users/khant/MFU Classes/1st Year/1st Sem/1501116 Computer Programming/Group Project/Number_Guessing_Game/obj/Debug/net9.0/Number_Guessing_Game.sourcelink.json

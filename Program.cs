@@ -1,5 +1,4 @@
 ﻿using System;
-using System.Collections.Generic;
 
 namespace Number_Guessing_Game
 {
@@ -99,19 +98,19 @@ namespace Number_Guessing_Game
                     attempts++;
                     guesses.Add(guess);
 
-                    if (guess < numberToGuess)
+                    if (guess < numberToGuess && guess >= min && guess <= max)
                     {
                         Console.ForegroundColor = ConsoleColor.DarkYellow;
                         Console.WriteLine("⬆️ Too low! Try higher number.\n");
                         Console.ResetColor();
                     }
-                    else if (guess > numberToGuess)
+                    else if (guess > numberToGuess && guess >= min && guess <= max)
                     {
                         Console.ForegroundColor = ConsoleColor.DarkYellow;
                         Console.WriteLine("⬇️ Too high! Try lower number.\n");
                         Console.ResetColor();
                     }
-                    else
+                    else if (guess == numberToGuess && guess >= min && guess <= max)
                     {
                         Console.ForegroundColor = ConsoleColor.Green;
                         Console.WriteLine($"\n🎉 Congratulations! You guessed right in {attempts} attempts!");
@@ -124,6 +123,12 @@ namespace Number_Guessing_Game
 
                         Console.WriteLine("\n------------------------------------------------\n");
                         break;
+                    }
+                    else
+                    {
+                        Console.ForegroundColor = ConsoleColor.Red;
+                        Console.WriteLine($"⚠️ Please guess a number within the range {min} to {max}.\n");
+                        Console.ResetColor();
                     }
                 }
                 else

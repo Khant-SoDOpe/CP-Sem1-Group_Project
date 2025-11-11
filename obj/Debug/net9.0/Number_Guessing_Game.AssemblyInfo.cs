@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Number_Guessing_Game")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+720cb4a27945ee4edb4f136768111c3a11488b04")]
 [assembly: System.Reflection.AssemblyProductAttribute("Number_Guessing_Game")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Number_Guessing_Game")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
